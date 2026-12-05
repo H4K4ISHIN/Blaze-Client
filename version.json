@@ -1,0 +1,8 @@
+{
+  "version": "1.2.4",
+  "releaseNotes": "Performance improvements, bug fixes, and launcher updates.",
+  "asarZipUrl": "BlazeClient-Update.zip",
+  "downloadUrl": "BlazeClient-Installer.exe",
+  "mandatory": true,
+  "releasedAt": "2026-12-05T19:06:18.981Z"
+}
