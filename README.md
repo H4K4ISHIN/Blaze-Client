@@ -4,9 +4,8 @@ High-performance Minecraft Java Edition launcher & PvP client.
 
 ## Download
 
-1. Go to the **Releases** tab on the right side of this repository.
-2. Download **`BlazeClient-Installer.exe`** from the latest release (`v1.2.4`).
-3. Run the installer and launch **Blaze Client**.
+- **[Download BlazeClient-Installer.exe (v1.2.5)](https://github.com/H4K4ISHIN/Blaze-Client/releases/latest/download/BlazeClient-Installer.exe)**
+- Browse all versions on the **[Releases](https://github.com/H4K4ISHIN/Blaze-Client/releases)** page.
 
 ## Features
 
