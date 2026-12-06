@@ -2,7 +2,7 @@
   "version": "1.2.10",
   "releaseNotes": "Blaze Client v1.2.10 - Fixed redirected GitHub release auto-update and automatic in-game mod + launcher UI syncing.",
   "asarZipUrl": "https://github.com/H4K4ISHIN/Blaze-Client/releases/latest/download/BlazeClient-Update.zip",
-  "downloadUrl": "https://github.com/H4K4ISHIN/Blaze-Client/releases/latest/download/BlazeClient-Installer.exe",
+  "downloadUrl": "https://github.com/H4K4ISHIN/Blaze-Client/releases/latest/download/BlazeClient-Installer-1.2.10.exe",
   "mandatory": true,
   "releasedAt": "2026-12-06T17:26:00.000Z"
 }
