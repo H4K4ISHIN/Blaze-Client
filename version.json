@@ -1,8 +1,8 @@
 {
-  "version": "1.2.17",
-  "releaseNotes": "Blaze Client v1.2.17 - Auto-updater now runs a full silent reinstall keeping all profiles, accounts, and settings intact.",
+  "version": "1.2.18",
+  "releaseNotes": "Blaze Client v1.2.18 - Added custom in-game Menu Background (Video, GIF, Image) with Launcher Settings picker.",
   "asarZipUrl": "https://github.com/H4K4ISHIN/Blaze-Client/releases/latest/download/BlazeClient-Update.zip",
-  "downloadUrl": "https://github.com/H4K4ISHIN/Blaze-Client/releases/latest/download/BlazeClient-Installer-1.2.17.exe",
+  "downloadUrl": "https://github.com/H4K4ISHIN/Blaze-Client/releases/latest/download/BlazeClient-Installer-1.2.18.exe",
   "mandatory": true,
-  "releasedAt": "2026-12-06T20:47:00.000Z"
+  "releasedAt": "2026-12-06T22:54:00.000Z"
 }
