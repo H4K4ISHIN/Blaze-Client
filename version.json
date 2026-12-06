@@ -1,8 +1,8 @@
 {
-  "version": "1.2.5",
-  "releaseNotes": "Blaze Client v1.2.5 - GitHub auto-updater, skin & performance fixes, and cleaner Play dashboard.",
+  "version": "1.2.7",
+  "releaseNotes": "Blaze Client v1.2.7 - Closing the launcher now exits completely with zero background process.",
   "asarZipUrl": "https://github.com/H4K4ISHIN/Blaze-Client/releases/latest/download/BlazeClient-Update.zip",
   "downloadUrl": "https://github.com/H4K4ISHIN/Blaze-Client/releases/latest/download/BlazeClient-Installer.exe",
   "mandatory": true,
-  "releasedAt": "2026-12-06T03:04:00.000Z"
+  "releasedAt": "2026-12-06T15:54:00.000Z"
 }
