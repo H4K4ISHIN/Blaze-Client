@@ -1,8 +1,8 @@
 {
-  "version": "1.2.19",
-  "releaseNotes": "Blaze Client v1.2.19 - Smooth zero-stutter 20fps in-game video background with lookahead decode buffer and GPU texture reuse.",
+  "version": "1.2.20",
+  "releaseNotes": "Blaze Client v1.2.20 - Fixed auto-reinstall not relaunching on PCs with restricted WScript/UAC by launching PowerShell directly.",
   "asarZipUrl": "https://github.com/H4K4ISHIN/Blaze-Client/releases/latest/download/BlazeClient-Update.zip",
-  "downloadUrl": "https://github.com/H4K4ISHIN/Blaze-Client/releases/latest/download/BlazeClient-Installer-1.2.19.exe",
+  "downloadUrl": "https://github.com/H4K4ISHIN/Blaze-Client/releases/latest/download/BlazeClient-Installer-1.2.20.exe",
   "mandatory": true,
-  "releasedAt": "2026-12-07T00:11:00.000Z"
+  "releasedAt": "2026-12-07T00:50:00.000Z"
 }
