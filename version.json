@@ -1,8 +1,8 @@
 {
-  "version": "1.2.16",
-  "releaseNotes": "Blaze Client v1.2.16 - Fixed launcher crash when opening Settings (lazy storage scan, symlink depth guard, and ErrorBoundary).",
+  "version": "1.2.17",
+  "releaseNotes": "Blaze Client v1.2.17 - Auto-updater now runs a full silent reinstall keeping all profiles, accounts, and settings intact.",
   "asarZipUrl": "https://github.com/H4K4ISHIN/Blaze-Client/releases/latest/download/BlazeClient-Update.zip",
-  "downloadUrl": "https://github.com/H4K4ISHIN/Blaze-Client/releases/latest/download/BlazeClient-Installer-1.2.16.exe",
+  "downloadUrl": "https://github.com/H4K4ISHIN/Blaze-Client/releases/latest/download/BlazeClient-Installer-1.2.17.exe",
   "mandatory": true,
-  "releasedAt": "2026-12-06T20:31:00.000Z"
+  "releasedAt": "2026-12-06T20:47:00.000Z"
 }
