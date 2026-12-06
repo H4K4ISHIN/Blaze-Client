@@ -1,8 +1,8 @@
 {
-  "version": "1.2.12",
-  "releaseNotes": "Blaze Client v1.2.12 - Fixed GitHub release asset ETIMEDOUT by removing IPv4 lock and adding Chromium net fallback.",
+  "version": "1.2.13",
+  "releaseNotes": "Blaze Client v1.2.13 - Synced UI & in-game mod version (1.2.13), versioned installer, and ETIMEDOUT-free GitHub auto-updater.",
   "asarZipUrl": "https://github.com/H4K4ISHIN/Blaze-Client/releases/latest/download/BlazeClient-Update.zip",
-  "downloadUrl": "https://github.com/H4K4ISHIN/Blaze-Client/releases/latest/download/BlazeClient-Installer-1.2.12.exe",
+  "downloadUrl": "https://github.com/H4K4ISHIN/Blaze-Client/releases/latest/download/BlazeClient-Installer-1.2.13.exe",
   "mandatory": true,
-  "releasedAt": "2026-12-06T18:13:00.000Z"
+  "releasedAt": "2026-12-06T18:42:00.000Z"
 }
