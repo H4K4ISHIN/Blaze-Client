@@ -1,8 +1,8 @@
 {
-  "version": "1.2.14",
-  "releaseNotes": "Blaze Client v1.2.14 - Fixed invisible Elytra when using custom capes and cleaned up PlayView & TitleBar UI.",
+  "version": "1.2.15",
+  "releaseNotes": "Blaze Client v1.2.15 - Fixed ASAR hot-swap trigger so downloaded updates apply and relaunch reliably.",
   "asarZipUrl": "https://github.com/H4K4ISHIN/Blaze-Client/releases/latest/download/BlazeClient-Update.zip",
-  "downloadUrl": "https://github.com/H4K4ISHIN/Blaze-Client/releases/latest/download/BlazeClient-Installer-1.2.14.exe",
+  "downloadUrl": "https://github.com/H4K4ISHIN/Blaze-Client/releases/latest/download/BlazeClient-Installer-1.2.15.exe",
   "mandatory": true,
-  "releasedAt": "2026-12-06T19:22:00.000Z"
+  "releasedAt": "2026-12-06T19:44:00.000Z"
 }
