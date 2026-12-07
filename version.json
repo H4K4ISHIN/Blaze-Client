@@ -1,8 +1,8 @@
 {
-  "version": "1.2.24",
-  "releaseNotes": "Blaze Client v1.2.24 - Custom dark Version/Loader dropdowns, 3-step Create Instance wizard, and lag-free Browse Mods (Modrinth only).",
+  "version": "1.2.25",
+  "releaseNotes": "Blaze Client v1.2.25 - Floating Versions inspector card and dynamic Browse Mods artwork background.",
   "asarZipUrl": "https://github.com/H4K4ISHIN/Blaze-Client/releases/latest/download/BlazeClient-Update.zip",
-  "downloadUrl": "https://github.com/H4K4ISHIN/Blaze-Client/releases/latest/download/BlazeClient-Installer-1.2.24.exe",
+  "downloadUrl": "https://github.com/H4K4ISHIN/Blaze-Client/releases/latest/download/BlazeClient-Installer-1.2.25.exe",
   "mandatory": true,
-  "releasedAt": "2026-12-07T16:46:00.000Z"
+  "releasedAt": "2026-12-07T19:22:00.000Z"
 }
