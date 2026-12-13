@@ -4,8 +4,11 @@ High-performance Minecraft Java Edition launcher & PvP client.
 
 ## Download
 
-- **[Download BlazeClient-Setup-1.2.94.exe (v1.2.94)](https://github.com/H4K4ISHIN/Blaze-Client/releases/latest/download/BlazeClient-Setup-1.2.94.exe)**
+- **[Download BlazeClient-Setup-1.2.95.exe (v1.2.95)](https://github.com/H4K4ISHIN/Blaze-Client/releases/latest/download/BlazeClient-Setup-1.2.95.exe)**
 - Browse all versions on the **[Releases](https://github.com/H4K4ISHIN/Blaze-Client/releases)** page.
+
+## v1.2.95
+- Fixes GitHub auto-update selecting the matching Windows installer, avoiding a silent fallback to the old launcher after an ASAR write is denied.
 
 ## v1.2.94
 - Removes the empty friends card and puts accepted friends below incoming and sent requests.
@@ -23,3 +26,4 @@ High-performance Minecraft Java Edition launcher & PvP client.
 - Reduced leaderboard panel width on the right.
 - Added Supabase Friends schema and profile setup; see `SUPABASE-SETUP-HI.md`.
 - Improved custom Discord avatar lookup; requires the updated SQL and Edge Function to be deployed.
+

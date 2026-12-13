@@ -1,8 +1,8 @@
 {
-  "version": "1.2.94",
-  "releaseNotes": "Friends list and private one-to-one chat; run friends-avatar-sync.sql and friends-chat.sql once in Supabase. Discord avatars and display names in account cards.",
+  "version": "1.2.95",
+  "releaseNotes": "Fixes GitHub auto-update choosing the lightweight ASAR patch instead of the Windows installer. The updater now picks the matching versioned installer to avoid reopening the older app after a denied file replacement.",
   "asarZipUrl": "https://github.com/H4K4ISHIN/Blaze-Client/releases/latest/download/BlazeClient-Update.zip",
-  "downloadUrl": "https://github.com/H4K4ISHIN/Blaze-Client/releases/latest/download/BlazeClient-Update.zip",
+  "downloadUrl": "https://github.com/H4K4ISHIN/Blaze-Client/releases/latest/download/BlazeClient-Setup-1.2.95.exe",
   "mandatory": true,
-  "releasedAt": "2026-12-13T08:05:36Z"
+  "releasedAt": "2026-12-13T09:11:13Z"
 }
