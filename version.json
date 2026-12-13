@@ -1,8 +1,8 @@
 {
-  "version": "1.2.90",
+  "version": "1.2.93",
+  "releaseNotes": "Discord profile sync on sign-in and Minecraft heartbeats; leaderboard names and avatars refresh automatically.",
   "asarZipUrl": "https://github.com/H4K4ISHIN/Blaze-Client/releases/latest/download/BlazeClient-Update.zip",
-  "downloadUrl": "https://github.com/H4K4ISHIN/Blaze-Client/releases/latest/download/BlazeClient-Installer-1.2.90.exe",
+  "downloadUrl": "https://github.com/H4K4ISHIN/Blaze-Client/releases/latest/download/BlazeClient-Update.zip",
   "mandatory": true,
-  "releasedAt": "2026-12-12T19:04:03.692Z",
-  "releaseNotes": "Blaze Client v1.2.90 - Moves the leaderboard panel clear of the sidebar and changes the selected period tab to white."
+  "releasedAt": "2026-12-12T21:42:35Z"
 }
