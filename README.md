@@ -4,8 +4,14 @@ High-performance Minecraft Java Edition launcher & PvP client.
 
 ## Download
 
-- **[Download BlazeClient-Installer-1.2.93.exe (v1.2.93)](https://github.com/H4K4ISHIN/Blaze-Client/releases/latest/download/BlazeClient-Installer-1.2.93.exe)**
+- **[Download BlazeClient-Setup-1.2.94.exe (v1.2.94)](https://github.com/H4K4ISHIN/Blaze-Client/releases/latest/download/BlazeClient-Setup-1.2.94.exe)**
 - Browse all versions on the **[Releases](https://github.com/H4K4ISHIN/Blaze-Client/releases)** page.
+
+## v1.2.94
+- Removes the empty friends card and puts accepted friends below incoming and sent requests.
+- Adds private one-to-one messaging between accepted friends, with messages refreshed automatically.
+- Displays Discord avatars and names in account and friend cards.
+- Run `friends-avatar-sync.sql` and `friends-chat.sql` once in Supabase SQL Editor before using friend avatars and chat.
 
 ## v1.2.93
 - Syncs each user's current Discord display name and avatar after Discord sign-in and during Minecraft playtime heartbeats.

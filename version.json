@@ -1,8 +1,8 @@
 {
-  "version": "1.2.93",
-  "releaseNotes": "Discord profile sync on sign-in and Minecraft heartbeats; leaderboard names and avatars refresh automatically.",
+  "version": "1.2.94",
+  "releaseNotes": "Friends list and private one-to-one chat; run friends-avatar-sync.sql and friends-chat.sql once in Supabase. Discord avatars and display names in account cards.",
   "asarZipUrl": "https://github.com/H4K4ISHIN/Blaze-Client/releases/latest/download/BlazeClient-Update.zip",
   "downloadUrl": "https://github.com/H4K4ISHIN/Blaze-Client/releases/latest/download/BlazeClient-Update.zip",
   "mandatory": true,
-  "releasedAt": "2026-12-12T21:42:35Z"
+  "releasedAt": "2026-12-13T08:05:36Z"
 }
