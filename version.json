@@ -1,8 +1,7 @@
 {
-  "version": "1.2.95",
-  "releaseNotes": "Fixes GitHub auto-update choosing the lightweight ASAR patch instead of the Windows installer. The updater now picks the matching versioned installer to avoid reopening the older app after a denied file replacement.",
-  "asarZipUrl": "https://github.com/H4K4ISHIN/Blaze-Client/releases/latest/download/BlazeClient-Update.zip",
-  "downloadUrl": "https://github.com/H4K4ISHIN/Blaze-Client/releases/latest/download/BlazeClient-Setup-1.2.95.exe",
+  "version": "1.3.0",
+  "releaseNotes": "Adds a profile-head notification menu, unread friend chat badges/read receipts, and friend online/Minecraft activity alerts. Run friends-notifications.sql in Supabase after friends-chat.sql.",
+  "downloadUrl": "https://github.com/H4K4ISHIN/Blaze-Client/releases/latest/download/BlazeClient-Installer-1.3.0.exe",
   "mandatory": true,
-  "releasedAt": "2026-12-13T09:11:13Z"
+  "releasedAt": "2026-12-13T19:09:53.728Z"
 }
